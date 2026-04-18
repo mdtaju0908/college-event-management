@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Runtime/upload data (keep placeholders)
+backend/uploads/certificates/*
+!backend/uploads/certificates/.gitkeep
+backend/uploads/logos/*
+!backend/uploads/logos/.gitkeep
+backend/uploads/signatures/*
+!backend/uploads/signatures/.gitkeep
